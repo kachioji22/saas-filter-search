@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SaaS - Search & Filter (Demo)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="filters">
+      <div class="filters-header">
+        <h3>Filters</h3>
+        <button class="clear">Clear</button>
+      </div>
+
+      <div class="filter-group">
+        <label class="label">Status</label>
+        <div class="chips">
+          <button class="chip active">All</button>
+          <button class="chip">Active</button>
+          <button class="chip">Paused</button>
+          <button class="chip">Draft</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label class="label">Category</label>
+        <select>
+          <option>All categories</option>
+          <option>Productivity</option>
+          <option>Analytics</option>
+          <option>Marketing</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label class="label">Price</label>
+        <div class="range">
+          <input type="range" min="0" max="100" value="50" />
+          <div class="range-values"><span>$0</span><span>$100</span></div>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label class="label">Tags</label>
+        <div class="tag-list">
+          <label><input type="checkbox" /> API</label>
+          <label><input type="checkbox" /> Charts</label>
+          <label><input type="checkbox" /> Integrations</label>
+          <label><input type="checkbox" /> Templates</label>
+        </div>
+      </div>
+
+      <div class="filter-footer">
+        <button class="apply">Apply filters</button>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="searchbar">
+        <div class="search-input">
+          <input placeholder="Search apps, integrations, people..." />
+          <button class="search-btn">Search</button>
+        </div>
+        <div class="actions">
+          <label class="sort">
+            Sort:
+            <select>
+              <option>Relevance</option>
+              <option>Newest</option>
+              <option>Popular</option>
+            </select>
+          </label>
+          <button class="create">+ New</button>
+        </div>
+      </header>
+
+      <section class="results-info">
+        <p><strong>128</strong> results • Showing <strong>1–12</strong></p>
+      </section>
+
+      <section class="results-grid">
+        <!-- sample cards -->
+        
+        <article class="card">
+          <div class="card-left">
+            <div class="logo">1</div>
+          </div>
+          <div class="card-main">
+            <h4>Product 1</h4>
+            <p class="muted">Short description of product 1. Integrations, API, and analytics.</p>
+            <div class="meta">
+              <span class="pill">Analytics</span>
+              <span class="pill">API</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="ghost">View</button>
+            <button class="primary">Select</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-left">
+            <div class="logo">2</div>
+          </div>
+          <div class="card-main">
+            <h4>Product 2</h4>
+            <p class="muted">Short description of product 2. Integrations, API, and analytics.</p>
+            <div class="meta">
+              <span class="pill">Analytics</span>
+              <span class="pill">API</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="ghost">View</button>
+            <button class="primary">Select</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-left">
+            <div class="logo">3</div>
+          </div>
+          <div class="card-main">
+            <h4>Product 3</h4>
+            <p class="muted">Short description of product 3. Integrations, API, and analytics.</p>
+            <div class="meta">
+              <span class="pill">Analytics</span>
+              <span class="pill">API</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="ghost">View</button>
+            <button class="primary">Select</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-left">
+            <div class="logo">4</div>
+          </div>
+          <div class="card-main">
+            <h4>Product 4</h4>
+            <p class="muted">Short description of product 4. Integrations, API, and analytics.</p>
+            <div class="meta">
+              <span class="pill">Analytics</span>
+              <span class="pill">API</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="ghost">View</button>
+            <button class="primary">Select</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-left">
+            <div class="logo">5</div>
+          </div>
+          <div class="card-main">
+            <h4>Product 5</h4>
+            <p class="muted">Short description of product 5. Integrations, API, and analytics.</p>
+            <div class="meta">
+              <span class="pill">Analytics</span>
+              <span class="pill">API</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="ghost">View</button>
+            <button class="primary">Select</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-left">
+            <div class="logo">6</div>
+          </div>
+          <div class="card-main">
+            <h4>Product 6</h4>
+            <p class="muted">Short description of product 6. Integrations, API, and analytics.</p>
+            <div class="meta">
+              <span class="pill">Analytics</span>
+              <span class="pill">API</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="ghost">View</button>
+            <button class="primary">Select</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-left">
+            <div class="logo">7</div>
+          </div>
+          <div class="card-main">
+            <h4>Product 7</h4>
+            <p class="muted">Short description of product 7. Integrations, API, and analytics.</p>
+            <div class="meta">
+              <span class="pill">Analytics</span>
+              <span class="pill">API</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="ghost">View</button>
+            <button class="primary">Select</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-left">
+            <div class="logo">8</div>
+          </div>
+          <div class="card-main">
+            <h4>Product 8</h4>
+            <p class="muted">Short description of product 8. Integrations, API, and analytics.</p>
+            <div class="meta">
+              <span class="pill">Analytics</span>
+              <span class="pill">API</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="ghost">View</button>
+            <button class="primary">Select</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-left">
+            <div class="logo">9</div>
+          </div>
+          <div class="card-main">
+            <h4>Product 9</h4>
+            <p class="muted">Short description of product 9. Integrations, API, and analytics.</p>
+            <div class="meta">
+              <span class="pill">Analytics</span>
+              <span class="pill">API</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="ghost">View</button>
+            <button class="primary">Select</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-left">
+            <div class="logo">10</div>
+          </div>
+          <div class="card-main">
+            <h4>Product 10</h4>
+            <p class="muted">Short description of product 10. Integrations, API, and analytics.</p>
+            <div class="meta">
+              <span class="pill">Analytics</span>
+              <span class="pill">API</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="ghost">View</button>
+            <button class="primary">Select</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-left">
+            <div class="logo">11</div>
+          </div>
+          <div class="card-main">
+            <h4>Product 11</h4>
+            <p class="muted">Short description of product 11. Integrations, API, and analytics.</p>
+            <div class="meta">
+              <span class="pill">Analytics</span>
+              <span class="pill">API</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="ghost">View</button>
+            <button class="primary">Select</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-left">
+            <div class="logo">12</div>
+          </div>
+          <div class="card-main">
+            <h4>Product 12</h4>
+            <p class="muted">Short description of product 12. Integrations, API, and analytics.</p>
+            <div class="meta">
+              <span class="pill">Analytics</span>
+              <span class="pill">API</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="ghost">View</button>
+            <button class="primary">Select</button>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+  <footer class="note">
+    <small>Design conversion demo — single screen (desktop) — built from a Figma community filter/search concept.</small>
+  </footer>
+</body>
+</html>
